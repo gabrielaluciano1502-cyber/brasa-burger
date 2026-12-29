@@ -1,0 +1,8 @@
+{
+  "name": "Brasa Burger — Cardápio Digital",
+  "description": "Cardápio digital artesanal da Brasa Burger com personalização de pedidos, carrinho interativo e finalização organizada pelo WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
