@@ -220,6 +220,8 @@ export function MenuSection({
                       name={item.name}
                       image={item.image}
                       visualVariant={item.visualVariant}
+                      sizeTag={item.sizeTag}
+                      imageZoom={item.imageZoom}
                       className="aspect-[4/3] w-full shrink-0 border-b border-[#2F2A26]"
                     />
 

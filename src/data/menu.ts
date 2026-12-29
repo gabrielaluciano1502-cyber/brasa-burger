@@ -90,7 +90,7 @@ export const MENU_ITEMS: MenuItem[] = [
     description:
       'Frango empanado crocante, queijo, alface e maionese da casa.',
     price: 31.9,
-    visualVariant: 'crispy-chicken',
+    image: '/src/assets/images/burger_crispy_chicken_1798513308666.jpg',
     servingNote: 'Empanamento artesanal crocante',
   },
   {
@@ -100,7 +100,7 @@ export const MENU_ITEMS: MenuItem[] = [
     description:
       'Hambúrguer vegetal, queijo, alface, tomate e molho especial.',
     price: 32.9,
-    visualVariant: 'veggie',
+    image: '/src/assets/images/burger_brasa_veggie_1798513309157.jpg',
     servingNote: 'Opção vegetariana selada na chapa',
   },
 
@@ -113,7 +113,7 @@ export const MENU_ITEMS: MenuItem[] = [
       'Brasa Clássico, batata frita individual e refrigerante lata.',
     price: 39.9,
     popular: true,
-    visualVariant: 'combo-classico',
+    image: '/src/assets/images/combo_classico_1798513309757.jpg',
     servingNote: 'Serve 1 pessoa · Economia de R$ 8,90',
   },
   {
@@ -144,7 +144,8 @@ export const MENU_ITEMS: MenuItem[] = [
     category: 'porcoes',
     description: 'Porção individual de batatas crocantes.',
     price: 12.9,
-    visualVariant: 'fries-p',
+    image: '/src/assets/images/fries_classic_1798513309591.jpg',
+    sizeTag: 'P · 150g',
     servingNote: 'Aproximadamente 150g',
   },
   {
@@ -153,7 +154,9 @@ export const MENU_ITEMS: MenuItem[] = [
     category: 'porcoes',
     description: 'Porção grande de batatas crocantes.',
     price: 19.9,
-    visualVariant: 'fries-g',
+    image: '/src/assets/images/fries_classic_1798513309591.jpg',
+    sizeTag: 'G · 320g',
+    imageZoom: true,
     servingNote: 'Ideal para compartilhar · 320g',
   },
   {
@@ -172,7 +175,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: 'porcoes',
     description: 'Anéis de cebola empanados e crocantes.',
     price: 18.9,
-    visualVariant: 'onion-rings',
+    image: '/src/assets/images/onion_rings_1798513309890.jpg',
     servingNote: '10 unidades sequinhas e douradas',
   },
 
@@ -183,16 +186,16 @@ export const MENU_ITEMS: MenuItem[] = [
     category: 'bebidas',
     description: 'Refrigerante Coca-Cola original gelado, lata de 350ml.',
     price: 6.0,
-    visualVariant: 'coca-cola',
+    image: '/src/assets/images/drink_coca_cola_brand_1798513745890.jpg',
     servingNote: '350ml bem gelada',
   },
   {
     id: 'guarana-lata',
-    name: 'Guaraná Lata',
+    name: 'Guaraná Antarctica Lata',
     category: 'bebidas',
-    description: 'Refrigerante Guaraná gelado, lata de 350ml.',
+    description: 'Refrigerante Guaraná Antarctica gelado, lata de 350ml.',
     price: 6.0,
-    visualVariant: 'guarana',
+    image: '/src/assets/images/drink_guarana_fix_1798513760154.jpg',
     servingNote: '350ml bem gelada',
   },
   {
@@ -201,16 +204,16 @@ export const MENU_ITEMS: MenuItem[] = [
     category: 'bebidas',
     description: 'Refrigerante Coca-Cola Zero Açúcar gelado, lata de 350ml.',
     price: 6.0,
-    visualVariant: 'coca-zero',
+    image: '/src/assets/images/drink_coca_zero_brand_1798513748238.jpg',
     servingNote: '350ml zero açúcar',
   },
   {
     id: 'agua-mineral',
-    name: 'Água Mineral',
+    name: 'Água Mineral Crystal',
     category: 'bebidas',
-    description: 'Água mineral natural sem gás, garrafa de 500ml.',
+    description: 'Água mineral natural Crystal sem gás, garrafa de 500ml.',
     price: 4.0,
-    visualVariant: 'agua',
+    image: '/src/assets/images/drink_agua_brand_1798513747907.jpg',
     servingNote: '500ml gelada',
   },
   {
@@ -229,7 +232,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: 'bebidas',
     description: 'Milkshake artesanal cremoso de morango com calda da fruta.',
     price: 16.9,
-    visualVariant: 'milkshake-morango',
+    image: '/src/assets/images/milkshake_morango_1798513310776.jpg',
     servingNote: 'Copo 400ml',
   },
 ];

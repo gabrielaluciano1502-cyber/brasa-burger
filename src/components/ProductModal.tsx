@@ -104,6 +104,8 @@ export function ProductModal({
             name={product.name}
             image={product.image}
             visualVariant={product.visualVariant}
+            sizeTag={product.sizeTag}
+            imageZoom={product.imageZoom}
             className="aspect-[16/10] w-full border-b border-[#2F2A26]"
           />
 

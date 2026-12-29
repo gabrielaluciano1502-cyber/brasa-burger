@@ -37,6 +37,10 @@ export interface MenuItem {
   visualVariant?: VisualVariant;
   /** Short ingredient or serving detail shown subtly inside customization */
   servingNote?: string;
+  /** Subtle corner label when sharing a photo across portion sizes (e.g. P · 150g) */
+  sizeTag?: string;
+  /** Optional subtle zoom class for distinguishing portion size visually */
+  imageZoom?: boolean;
 }
 
 export interface SelectedAddon {
